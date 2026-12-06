@@ -1,0 +1,373 @@
+export const CHARACTERS = [
+  // 旧約聖書
+  {
+    id: 'adam-eve',
+    name: 'アダムとエバ',
+    reading: 'あだむとえば',
+    traditionId: 'old-testament',
+    role: '最初の人間',
+    symbol: '知恵の木の実・エデンの園',
+    summary:
+      '神が地の塵から造った最初の男アダムと、その肋骨から造られた最初の女エバ。禁じられた善悪の知識の実を食べたことで、楽園を離れ、労働と死のある地上を歩み始める。',
+    storyIds: ['ot-eden'],
+    relatedIds: ['noah'],
+  },
+  {
+    id: 'noah',
+    name: 'ノア',
+    reading: 'のあ',
+    traditionId: 'old-testament',
+    role: '箱舟を造った義人',
+    symbol: '箱舟・オリーブの葉・虹',
+    summary:
+      '悪が満ちた地上にあって神に従い続けた人物。神の命を受けて巨大な箱舟を造り、家族とあらゆる動物のつがいを大洪水から救い出した。洪水後に虹の契約を受ける。',
+    storyIds: ['ot-noah'],
+    relatedIds: ['adam-eve', 'moses'],
+  },
+  {
+    id: 'moses',
+    name: 'モーセ',
+    reading: 'もーせ',
+    traditionId: 'old-testament',
+    role: 'イスラエルの民を導いた預言者',
+    symbol: '杖・紅海・十戒の石板',
+    summary:
+      'エジプト王女の庇護のもとで育ちながら、苦しむ同胞の民を率いて脱出（出エジプト）を成し遂げた指導者。燃える柴の中で神の声を聞き、杖を掲げて紅海を割った。',
+    storyIds: ['ot-moses'],
+    relatedIds: ['noah'],
+  },
+
+  // ギリシャ神話
+  {
+    id: 'zeus',
+    name: 'ゼウス',
+    reading: 'ぜうす',
+    traditionId: 'greek',
+    role: 'オリンポスの最高神・雷霆の支配者',
+    symbol: '雷霆・鷲',
+    summary:
+      '父クロノスを倒して神々の王となった天空神。秩序を守る一方、人間へ火を授けたプロメテウスに苛烈な罰を下すなど、絶対的な権威と気まぐれを併せ持つ。',
+    storyIds: ['gr-prometheus'],
+    relatedIds: ['prometheus', 'pandora', 'hades'],
+  },
+  {
+    id: 'prometheus',
+    name: 'プロメテウス',
+    reading: 'ぷろめてうす',
+    traditionId: 'greek',
+    role: '人間に火をもたらした先見の巨人',
+    symbol: '盗まれた火・鎖',
+    summary:
+      '「先に見通す者」の名を持つティターン神族。寒さと闇に震える人間を哀れみ、神々の火を盗んで与えた。ゼウスの怒りを買い、岩山に縛りつけられる罰を耐え抜く。',
+    storyIds: ['gr-prometheus'],
+    relatedIds: ['zeus', 'pandora'],
+  },
+  {
+    id: 'pandora',
+    name: 'パンドラ',
+    reading: 'ぱんどら',
+    traditionId: 'greek',
+    role: '神々からあらゆる贈り物を授かった最初の女',
+    symbol: '開けてはならない甕（箱）',
+    summary:
+      '火を盗まれた報復として神々が造り出した女性。開けることを禁じられた甕のふたを開けてしまい、あらゆる災いが世界に飛び出すが、底には「希望」だけが残った。',
+    storyIds: ['gr-prometheus'],
+    relatedIds: ['prometheus', 'zeus'],
+  },
+  {
+    id: 'orpheus',
+    name: 'オルフェウス',
+    reading: 'おるふぇうす',
+    traditionId: 'greek',
+    role: '万物をも涙させる竪琴の詩人',
+    symbol: '竪琴（リラ）',
+    summary:
+      '奏でる音色で猛獣も川の流れさえも止めたとされる稀代の楽人。亡き妻エウリュディケを取り戻すため生きたまま冥界へ下るが、地上目前で禁を破り振り返ってしまう。',
+    storyIds: ['gr-orpheus'],
+    relatedIds: ['eurydice', 'hades', 'izanagi'],
+  },
+  {
+    id: 'eurydice',
+    name: 'エウリュディケ',
+    reading: 'えうりゅでぃけ',
+    traditionId: 'greek',
+    role: 'オルフェウスの妻である森の妖精',
+    symbol: '毒蛇・冥界の影',
+    summary:
+      'オルフェウスと結ばれた直後、毒蛇に噛まれて命を落とした妖精。夫の竪琴によって一度は地上へ戻る許しを得るが、夫が振り返った瞬間に再び冥界へ引き戻された。',
+    storyIds: ['gr-orpheus'],
+    relatedIds: ['orpheus', 'hades'],
+  },
+  {
+    id: 'hades',
+    name: 'ハデス',
+    reading: 'はです',
+    traditionId: 'greek',
+    role: '冥界の王',
+    symbol: '冥界の玉座・番犬ケルベロス',
+    summary:
+      '死者の国を治める厳格な神。滅多に慈悲を見せないが、オルフェウスの切実な竪琴の調べに心を動かされ、「地上に出るまで振り返らない」という条件で妻の帰還を許した。',
+    storyIds: ['gr-orpheus'],
+    relatedIds: ['zeus', 'orpheus', 'eurydice'],
+  },
+  {
+    id: 'daedalus-icarus',
+    name: 'ダイダロスとイカロス',
+    reading: 'だいだろすといかろす',
+    traditionId: 'greek',
+    role: '天才職人父と、空を翔けた息子',
+    symbol: '蝋で固めた鳥の翼・迷宮',
+    summary:
+      'クレタ島の迷宮を設計した名工ダイダロスと、その息子イカロス。鳥の羽と蝋で翼を作って幽閉された島から脱出するが、太陽に近づきすぎたイカロスは海へ墜落した。',
+    storyIds: ['gr-icarus'],
+    relatedIds: ['prometheus'],
+  },
+
+  // 北欧神話
+  {
+    id: 'odin',
+    name: 'オーディン',
+    reading: 'おーでぃん',
+    traditionId: 'norse',
+    role: '知恵と戦いを司る主神',
+    symbol: '片目・二羽のカラス（フギンとムニン）・槍グングニル',
+    summary:
+      'アース神族の最高神。やがて訪れる世界の終末ラグナロクに備えるため、自らの片目を差し出してまで知恵の泉の水を飲んだ、執念深い探究者でもある。',
+    storyIds: ['no-yggdrasil', 'no-odin-eye', 'no-baldr', 'no-ragnarok'],
+    relatedIds: ['loki', 'thor', 'baldr', 'mimir'],
+  },
+  {
+    id: 'mimir',
+    name: 'ミーミル',
+    reading: 'みーみる',
+    traditionId: 'norse',
+    role: '知恵の泉を守る賢者',
+    symbol: '知恵の泉・角杯ギャラルホルン',
+    summary:
+      'ユグドラシルの根元にある知恵の泉の番人。毎日その水を飲んであらゆる知恵に通じており、オーディンに泉の水を与える代償として片目を求めた。',
+    storyIds: ['no-yggdrasil', 'no-odin-eye'],
+    relatedIds: ['odin'],
+  },
+  {
+    id: 'loki',
+    name: 'ロキ',
+    reading: 'ろき',
+    traditionId: 'norse',
+    role: '神々と巨人の狭間に立つトリックスター',
+    symbol: '変身・ヤドリギの矢',
+    summary:
+      '機転で神々を何度も救う一方、悪意といたずらで破滅をもたらす異端の存在。バルドルの弱点であるヤドリギを探り当て、世界をラグナロクへと決定的に傾けた。',
+    storyIds: ['no-baldr', 'no-ragnarok'],
+    relatedIds: ['odin', 'baldr', 'thor'],
+  },
+  {
+    id: 'baldr',
+    name: 'バルドル',
+    reading: 'ばるどる',
+    traditionId: 'norse',
+    role: '誰からも愛された光の神',
+    symbol: '光・ヤドリギ',
+    summary:
+      'オーディンとフリッグの息子で、清らかさと美しさで神々に愛された。母の誓約によってあらゆる物から守られていたが、誓いを交わさなかった小さなヤドリギに命を奪われた。',
+    storyIds: ['no-baldr', 'no-ragnarok'],
+    relatedIds: ['odin', 'loki'],
+  },
+  {
+    id: 'thor',
+    name: 'トール',
+    reading: 'とーる',
+    traditionId: 'norse',
+    role: '雷と力の守護神',
+    symbol: '槌ミョルニル・山羊の戦車',
+    summary:
+      '神々の国と人間の世界を巨人から守る豪傑。ラグナロクでは世界を取り巻く大蛇ヨルムンガンドと死闘を繰り広げ、相討ちとなって倒れる。',
+    storyIds: ['no-yggdrasil', 'no-ragnarok'],
+    relatedIds: ['odin', 'loki'],
+  },
+
+  // 日本神話
+  {
+    id: 'izanagi',
+    name: 'イザナギ',
+    reading: 'いざなぎ',
+    traditionId: 'japanese',
+    role: '国を生んだ男神',
+    symbol: '天沼矛・禊ぎの水',
+    summary:
+      '妻イザナミとともに日本の島々と多くの神々を生んだ。亡き妻を追い黄泉の国へ向かうが、「見てはならない」という約束を破ってしまい、逃走の果てに禊ぎを行って三貴子を生む。',
+    storyIds: ['jp-kuniumi', 'jp-amanoiwato'],
+    relatedIds: ['izanami', 'amaterasu', 'susanoo', 'orpheus'],
+  },
+  {
+    id: 'izanami',
+    name: 'イザナミ',
+    reading: 'いざなみ',
+    traditionId: 'japanese',
+    role: '国生みの女神・黄泉の主',
+    symbol: '黄泉津平坂・千引の岩',
+    summary:
+      'イザナギの妻として国と神々を生むが、火の神カグツチを生んだ際の大火傷で命を落とす。黄泉の国で夫に禁忌を破られたことから決別し、死の世界の支配者となる。',
+    storyIds: ['jp-kuniumi'],
+    relatedIds: ['izanagi'],
+  },
+  {
+    id: 'amaterasu',
+    name: 'アマテラス',
+    reading: 'あまてらす',
+    traditionId: 'japanese',
+    role: '高天原を治める太陽の女神',
+    symbol: '八咫鏡・太陽',
+    summary:
+      'イザナギの左目から生まれた太陽神。弟スサノオの度重なる乱暴に心を痛めて天岩戸に籠もり、世界を闇に閉ざすが、神々の機転と宴によって再び光を戻した。',
+    storyIds: ['jp-kuniumi', 'jp-amanoiwato', 'jp-orochi'],
+    relatedIds: ['izanagi', 'susanoo', 'amenouzume'],
+  },
+  {
+    id: 'susanoo',
+    name: 'スサノオ',
+    reading: 'すさのお',
+    traditionId: 'japanese',
+    role: '嵐を呼ぶ荒ぶる神・出雲の英雄',
+    symbol: '十拳剣・草薙剣',
+    summary:
+      '高天原で暴れて追放された問題児でありながら、地上の出雲へ降りると知恵と勇気でヤマタノオロチを退治し、クシナダヒメを救う英雄へと変貌を遂げた。',
+    storyIds: ['jp-amanoiwato', 'jp-orochi'],
+    relatedIds: ['amaterasu', 'izanagi'],
+  },
+  {
+    id: 'amenouzume',
+    name: 'アメノウズメ',
+    reading: 'あめのうずめ',
+    traditionId: 'japanese',
+    role: '芸能と笑いの女神',
+    symbol: '伏せた桶・神楽の舞',
+    summary:
+      '天岩戸の前で桶を踏み鳴らしながら大胆に舞い踊り、八百万の神々の大笑いを引き起こした女神。その笑い声がアマテラスの好奇心を誘い、世界に光を取り戻した。',
+    storyIds: ['jp-amanoiwato'],
+    relatedIds: ['amaterasu'],
+  },
+
+  // 仏教の物語
+  {
+    id: 'buddha',
+    name: '釈迦（シッダールタ）',
+    reading: 'しゃか（しっだーるた）',
+    traditionId: 'buddhism',
+    role: '苦しみを超える道を見出した目覚めた人（ブッダ）',
+    symbol: '菩提樹・法輪・蓮華',
+    summary:
+      'シャカ族の王子として不自由なく育つが、老・病・死の現実に衝撃を受けて出家。極端な苦行を捨て、菩提樹の下で深い瞑想の果てに悟りを開き、人々の苦しみに寄り添い続けた。',
+    storyIds: ['bu-awakening', 'bu-rabbit', 'bu-kisagotami', 'bu-angulimala'],
+    relatedIds: ['kisagotami', 'angulimala'],
+  },
+  {
+    id: 'moon-rabbit',
+    name: '森のうさぎ（菩薩の前世）',
+    reading: 'もりのうさぎ',
+    traditionId: 'buddhism',
+    role: '見返りを求めず施しを行ったうさぎ',
+    symbol: '月・焚き火',
+    summary:
+      'ジャータカ（本生譚）に語られる釈迦の前世の姿。旅の老人に食べ物を差し出せない自分を恥じ、自らの身を火に投じようとした無私の心を帝釈天が讃え、その姿を月に刻んだ。',
+    storyIds: ['bu-rabbit'],
+    relatedIds: ['buddha'],
+  },
+  {
+    id: 'kisagotami',
+    name: 'キサーゴータミー',
+    reading: 'きさーごーたみー',
+    traditionId: 'buddhism',
+    role: 'わが子を亡くし、死の普遍を知った母',
+    symbol: '一粒のからし種',
+    summary:
+      '幼い息子を亡くして正気を失いかけた女性。釈迦に「誰も死んだことのない家からからし種をもらってきなさい」と言われ町を歩くうち、死は自分だけの悲劇ではないと悟る。',
+    storyIds: ['bu-kisagotami'],
+    relatedIds: ['buddha'],
+  },
+  {
+    id: 'angulimala',
+    name: 'アングリマーラ',
+    reading: 'あんぐりまーら',
+    traditionId: 'buddhism',
+    role: '恐れられた殺人鬼から穏やかな修行者へ転じた男',
+    symbol: '指の首飾り（のちに捨て去る）',
+    summary:
+      '師の誤った教えに追い詰められ、人々の指を集めて恐れられた男。静かに歩く釈迦をいくら走っても追いつけず、「わたしはすでに止まっている。止まっていないのはお前だ」の言葉で目が覚める。',
+    storyIds: ['bu-angulimala'],
+    relatedIds: ['buddha'],
+  },
+
+  // インド神話
+  {
+    id: 'vishnu',
+    name: 'ヴィシュヌ',
+    reading: 'ゔぃしゅぬ',
+    traditionId: 'indian',
+    role: '宇宙の秩序を守る維持神',
+    symbol: '法螺貝・円盤チャクラ・十の化身',
+    summary:
+      '世界の均衡が崩れるたび、大亀やラーマ、クリシュナなどの化身（アヴァターラ）となって現れる神。乳海攪拌では大亀クールマとなって山を支え、神々を導いた。',
+    storyIds: ['in-churning', 'in-ramayana', 'in-gita'],
+    relatedIds: ['shiva', 'rama', 'krishna'],
+  },
+  {
+    id: 'shiva',
+    name: 'シヴァ',
+    reading: 'しゔぁ',
+    traditionId: 'indian',
+    role: '破壊と再生を司る苦行の神',
+    symbol: '三叉戟・青い喉・三日月',
+    summary:
+      '恐るべき破壊力と深い慈悲を併せ持つ大神。乳海攪拌で世界を滅ぼしかねない猛毒ハーラーハラが湧き出たとき、自らそれを飲み干し、喉に留めて世界を救った。',
+    storyIds: ['in-churning'],
+    relatedIds: ['vishnu'],
+  },
+  {
+    id: 'rama',
+    name: 'ラーマ王子',
+    reading: 'らーまおうじ',
+    traditionId: 'indian',
+    role: '法（ダルマ）を貫く理想の王子',
+    symbol: '弓矢・ヴィシュヌの化身',
+    summary:
+      '『ラーマーヤナ』の主人公。継母の策略で王位を奪われ14年の森の追放を受け入れたのち、魔王ラーヴァナにさらわれた妻シーターを奪還するため、猿族のハヌマーンらと海を越える。',
+    storyIds: ['in-ramayana'],
+    relatedIds: ['vishnu', 'sita-hanuman'],
+  },
+  {
+    id: 'sita-hanuman',
+    name: 'シーターとハヌマーン',
+    reading: 'しーたーとはぬまーん',
+    traditionId: 'indian',
+    role: '誇り高い王妃と、空を翔ける猿の英雄',
+    symbol: 'ラーマの指輪・海を越える跳躍',
+    summary:
+      'ラーマの妻シーターは魔王に囚われても誇りを失わず、風の神の子ハヌマーンはひと跳びで海を渡って彼女を見つけ出し、ラーマ軍の勝利に決定的な働きをした。',
+    storyIds: ['in-ramayana'],
+    relatedIds: ['rama'],
+  },
+  {
+    id: 'arjuna',
+    name: 'アルジュナ',
+    reading: 'あるじゅな',
+    traditionId: 'indian',
+    role: '戦場で立ちすくんだ天才弓士',
+    symbol: '弓ガーンディーヴァ・戦車',
+    summary:
+      '『マハーバーラタ』の中心人物のひとり。一族同士が殺し合う大戦の直前、敵陣に恩師や親族の姿を見て弓を落とし、御者クリシュナに人生と行動の意味を問いかける。',
+    storyIds: ['in-gita'],
+    relatedIds: ['krishna'],
+  },
+  {
+    id: 'krishna',
+    name: 'クリシュナ',
+    reading: 'くりしゅな',
+    traditionId: 'indian',
+    role: 'アルジュナの御者にしてヴィシュヌの化身',
+    symbol: '戦車の手綱・宇宙の姿',
+    summary:
+      '友としてアルジュナの戦車を駆る御者であり、その正体は最高神ヴィシュヌの化身。迷うアルジュナに「結果への執着を離れ、なすべき務めを果たせ」と『バガヴァッド・ギーター』を説いた。',
+    storyIds: ['in-gita'],
+    relatedIds: ['arjuna', 'vishnu'],
+  },
+];

@@ -1,0 +1,18 @@
+{
+  "name": "世界神話文庫",
+  "short_name": "神話文庫",
+  "description": "旧約聖書・ギリシャ・北欧・日本・仏教・インドの物語を1話3〜5分で読み、地域とつながりで学べる読書ライブラリ",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F8FA",
+  "theme_color": "#1D3E6E",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

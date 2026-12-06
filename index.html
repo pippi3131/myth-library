@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>世界神話文庫</title>
+  <meta name="description" content="旧約聖書・ギリシャ・北欧・日本・仏教・インドの物語を1話3〜5分で読み、地域とつながりで学べる読書ライブラリ">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#1D3E6E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="site-header-inner">
+      <a href="#library" class="brand" id="brand-link">世界神話文庫</a>
+
+      <nav class="main-nav" aria-label="主要メニュー">
+        <a href="#library" class="nav-link" data-nav="library">書架</a>
+        <a href="#map" class="nav-link" data-nav="map">世界地図</a>
+        <a href="#characters" class="nav-link" data-nav="characters">人物図鑑</a>
+      </nav>
+
+      <div class="header-tools">
+        <label class="theme-switch" title="表示テーマの切り替え">
+          <input type="checkbox" id="dark-mode-toggle" aria-label="夜モードに切り替え">
+          <span class="theme-switch-label" id="dark-mode-label">夜</span>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main" id="app" tabindex="-1">
+    <noscript>
+      <p class="noscript-note">このアプリはJavaScriptを使用して物語を表示します。ブラウザの設定でJavaScriptを有効にしてください。</p>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <p class="footer-note">
+        世界神話文庫：旧約聖書・ギリシャ神話・北欧神話・日本神話・仏教説話・インド神話の古典伝承をもとに、現代語で書き下ろした個人向け読書ライブラリ。
+      </p>
+      <p class="footer-meta">読了記録としおりはこのブラウザ内に保存されます。</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
